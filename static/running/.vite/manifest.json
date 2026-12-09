@@ -3,8 +3,8 @@
     "file": "assets/Layout-BgDoSDKq.css",
     "src": "_Layout-BgDoSDKq.css"
   },
-  "_Layout-BkIA4-Bx.js": {
-    "file": "assets/Layout-BkIA4-Bx.js",
+  "_Layout-kBBDcVGz.js": {
+    "file": "assets/Layout-kBBDcVGz.js",
     "name": "Layout",
     "imports": [
       "_jsx-runtime-m7G7yzlP.js",
@@ -157,7 +157,7 @@
     ]
   },
   "assets/year_summary_2019.svg": {
-    "file": "assets/year_summary_2019-Bw1fEDEV.js",
+    "file": "assets/year_summary_2019-CJOGPXzv.js",
     "name": "year_summary_2019",
     "src": "assets/year_summary_2019.svg",
     "isDynamicEntry": true,
@@ -166,7 +166,7 @@
     ]
   },
   "assets/year_summary_2020.svg": {
-    "file": "assets/year_summary_2020-B-LBqSdf.js",
+    "file": "assets/year_summary_2020-C87v8pBn.js",
     "name": "year_summary_2020",
     "src": "assets/year_summary_2020.svg",
     "isDynamicEntry": true,
@@ -175,7 +175,7 @@
     ]
   },
   "assets/year_summary_2021.svg": {
-    "file": "assets/year_summary_2021-CBmx8Ef3.js",
+    "file": "assets/year_summary_2021-vl5vSJep.js",
     "name": "year_summary_2021",
     "src": "assets/year_summary_2021.svg",
     "isDynamicEntry": true,
@@ -184,7 +184,7 @@
     ]
   },
   "assets/year_summary_2022.svg": {
-    "file": "assets/year_summary_2022-BtQaiFCq.js",
+    "file": "assets/year_summary_2022-BsyYuRp1.js",
     "name": "year_summary_2022",
     "src": "assets/year_summary_2022.svg",
     "isDynamicEntry": true,
@@ -193,7 +193,7 @@
     ]
   },
   "assets/year_summary_2023.svg": {
-    "file": "assets/year_summary_2023-DA85y8NP.js",
+    "file": "assets/year_summary_2023-CmIaz_MC.js",
     "name": "year_summary_2023",
     "src": "assets/year_summary_2023.svg",
     "isDynamicEntry": true,
@@ -202,7 +202,7 @@
     ]
   },
   "assets/year_summary_2024.svg": {
-    "file": "assets/year_summary_2024-D39IxOdt.js",
+    "file": "assets/year_summary_2024-Covaswu2.js",
     "name": "year_summary_2024",
     "src": "assets/year_summary_2024.svg",
     "isDynamicEntry": true,
@@ -211,7 +211,7 @@
     ]
   },
   "assets/year_summary_2025.svg": {
-    "file": "assets/year_summary_2025-BmcnJLhs.js",
+    "file": "assets/year_summary_2025-D4eHAB98.js",
     "name": "year_summary_2025",
     "src": "assets/year_summary_2025.svg",
     "isDynamicEntry": true,
@@ -220,7 +220,7 @@
     ]
   },
   "assets/year_summary_2026.svg": {
-    "file": "assets/year_summary_2026-D6eOU6jD.js",
+    "file": "assets/year_summary_2026-CJn_b37h.js",
     "name": "year_summary_2026",
     "src": "assets/year_summary_2026.svg",
     "isDynamicEntry": true,
@@ -229,7 +229,7 @@
     ]
   },
   "index.html": {
-    "file": "assets/index-wsoPf3L2.js",
+    "file": "assets/index-xH-S_Krw.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -254,7 +254,7 @@
     "isDynamicEntry": true
   },
   "src/components/ActivityList/ActivityChart.tsx": {
-    "file": "assets/ActivityChart-BdpahoBl.js",
+    "file": "assets/ActivityChart-ClK0y72G.js",
     "name": "ActivityChart",
     "src": "src/components/ActivityList/ActivityChart.tsx",
     "isDynamicEntry": true,
@@ -280,24 +280,24 @@
     ]
   },
   "src/pages/404.tsx": {
-    "file": "assets/404-DpFtKLu9.js",
+    "file": "assets/404-DEg6Lnd7.js",
     "name": "404",
     "src": "src/pages/404.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_jsx-runtime-m7G7yzlP.js",
-      "_Layout-BkIA4-Bx.js"
+      "_Layout-kBBDcVGz.js"
     ]
   },
   "src/pages/index.tsx": {
-    "file": "assets/pages-DdUJoEDz.js",
+    "file": "assets/pages-DE2JD3Kt.js",
     "name": "pages",
     "src": "src/pages/index.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_jsx-runtime-m7G7yzlP.js",
       "index.html",
-      "_Layout-BkIA4-Bx.js",
+      "_Layout-kBBDcVGz.js",
       "_useActivities-TxCBPDot.js",
       "_useTheme-bxRh6LkJ.js",
       "_utils-Bm3LTcGB.js",
@@ -311,7 +311,7 @@
     ]
   },
   "src/pages/total.tsx": {
-    "file": "assets/total-BkFWGgrq.js",
+    "file": "assets/total-ZEIAGSW2.js",
     "name": "total",
     "src": "src/pages/total.tsx",
     "isDynamicEntry": true,
