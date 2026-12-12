@@ -1,10 +1,6 @@
 {
-  "_Layout-BgDoSDKq.css": {
-    "file": "assets/Layout-BgDoSDKq.css",
-    "src": "_Layout-BgDoSDKq.css"
-  },
-  "_Layout-Ciz2COJt.js": {
-    "file": "assets/Layout-Ciz2COJt.js",
+  "_Layout-BRBySxut.js": {
+    "file": "assets/Layout-BRBySxut.js",
     "name": "Layout",
     "imports": [
       "_jsx-runtime-m7G7yzlP.js",
@@ -14,6 +10,10 @@
     "css": [
       "assets/Layout-BgDoSDKq.css"
     ]
+  },
+  "_Layout-BgDoSDKq.css": {
+    "file": "assets/Layout-BgDoSDKq.css",
+    "src": "_Layout-BgDoSDKq.css"
   },
   "_const-mgm2GzK7.js": {
     "file": "assets/const-mgm2GzK7.js",
@@ -157,7 +157,7 @@
     ]
   },
   "assets/year_summary_2019.svg": {
-    "file": "assets/year_summary_2019-ByONgngI.js",
+    "file": "assets/year_summary_2019-cQ9nKcrJ.js",
     "name": "year_summary_2019",
     "src": "assets/year_summary_2019.svg",
     "isDynamicEntry": true,
@@ -166,7 +166,7 @@
     ]
   },
   "assets/year_summary_2020.svg": {
-    "file": "assets/year_summary_2020-C1IxUHT8.js",
+    "file": "assets/year_summary_2020-CeBhI3w2.js",
     "name": "year_summary_2020",
     "src": "assets/year_summary_2020.svg",
     "isDynamicEntry": true,
@@ -175,7 +175,7 @@
     ]
   },
   "assets/year_summary_2021.svg": {
-    "file": "assets/year_summary_2021-DOcIQI8-.js",
+    "file": "assets/year_summary_2021-Cprm5KRk.js",
     "name": "year_summary_2021",
     "src": "assets/year_summary_2021.svg",
     "isDynamicEntry": true,
@@ -184,7 +184,7 @@
     ]
   },
   "assets/year_summary_2022.svg": {
-    "file": "assets/year_summary_2022-BGYqrfBS.js",
+    "file": "assets/year_summary_2022-CM1XLwYh.js",
     "name": "year_summary_2022",
     "src": "assets/year_summary_2022.svg",
     "isDynamicEntry": true,
@@ -193,7 +193,7 @@
     ]
   },
   "assets/year_summary_2023.svg": {
-    "file": "assets/year_summary_2023-Br06_mqm.js",
+    "file": "assets/year_summary_2023-mDgjQaib.js",
     "name": "year_summary_2023",
     "src": "assets/year_summary_2023.svg",
     "isDynamicEntry": true,
@@ -202,7 +202,7 @@
     ]
   },
   "assets/year_summary_2024.svg": {
-    "file": "assets/year_summary_2024-DKDl2U-b.js",
+    "file": "assets/year_summary_2024-DBJHxxE4.js",
     "name": "year_summary_2024",
     "src": "assets/year_summary_2024.svg",
     "isDynamicEntry": true,
@@ -211,7 +211,7 @@
     ]
   },
   "assets/year_summary_2025.svg": {
-    "file": "assets/year_summary_2025-BpzB5Wdz.js",
+    "file": "assets/year_summary_2025-CWoVOvhh.js",
     "name": "year_summary_2025",
     "src": "assets/year_summary_2025.svg",
     "isDynamicEntry": true,
@@ -220,7 +220,7 @@
     ]
   },
   "assets/year_summary_2026.svg": {
-    "file": "assets/year_summary_2026-CywOsa7D.js",
+    "file": "assets/year_summary_2026-Bn5nDTaM.js",
     "name": "year_summary_2026",
     "src": "assets/year_summary_2026.svg",
     "isDynamicEntry": true,
@@ -229,7 +229,7 @@
     ]
   },
   "index.html": {
-    "file": "assets/index-DqvZsJws.js",
+    "file": "assets/index-CZP1y_85.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -254,7 +254,7 @@
     "isDynamicEntry": true
   },
   "src/components/ActivityList/ActivityChart.tsx": {
-    "file": "assets/ActivityChart-C0sNXNfT.js",
+    "file": "assets/ActivityChart-W8lpOBCN.js",
     "name": "ActivityChart",
     "src": "src/components/ActivityList/ActivityChart.tsx",
     "isDynamicEntry": true,
@@ -280,24 +280,24 @@
     ]
   },
   "src/pages/404.tsx": {
-    "file": "assets/404-pCMQuc5c.js",
+    "file": "assets/404-C1gksiZM.js",
     "name": "404",
     "src": "src/pages/404.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_jsx-runtime-m7G7yzlP.js",
-      "_Layout-Ciz2COJt.js"
+      "_Layout-BRBySxut.js"
     ]
   },
   "src/pages/index.tsx": {
-    "file": "assets/pages-C8NNmz9I.js",
+    "file": "assets/pages-BuqwNNl7.js",
     "name": "pages",
     "src": "src/pages/index.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_jsx-runtime-m7G7yzlP.js",
       "index.html",
-      "_Layout-Ciz2COJt.js",
+      "_Layout-BRBySxut.js",
       "_useActivities-TxCBPDot.js",
       "_useTheme-bxRh6LkJ.js",
       "_utils-Bm3LTcGB.js",
@@ -311,7 +311,7 @@
     ]
   },
   "src/pages/total.tsx": {
-    "file": "assets/total-D5VcKDpv.js",
+    "file": "assets/total-C2aWZuz0.js",
     "name": "total",
     "src": "src/pages/total.tsx",
     "isDynamicEntry": true,
